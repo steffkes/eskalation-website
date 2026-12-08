@@ -75,7 +75,6 @@ useSiteHead(event);
 
       <CompetitionsFooter
         :event="event"
-        imprint="/impressum"
         class="px-6 pb-6"
       />
     </div>
