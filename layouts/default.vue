@@ -73,7 +73,7 @@ useSiteHead(event);
 
       <slot />
 
-      <CompetitionsFooter :event="event" class="px-6 pb-6" />
+      <CompetitionsFooter :event="event" name="Eskalation" class="px-6 pb-6" />
     </div>
   </div>
 </template>
