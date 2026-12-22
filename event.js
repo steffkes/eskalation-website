@@ -2,7 +2,7 @@ export const event = {
   "@context": "https://schema.org",
   "@type": "SportsEvent",
   url: "https://eskalation.gelungen.es",
-  name: "Eskalation · Rise Against the Machine",
+  name: "Eskalation",
   description: "In Bewegung war die Treppe bisher nie!",
   subEvent: [
     {
@@ -23,3 +23,6 @@ export const event = {
     telephone: "+49 160 970 48 114",
   },
 };
+
+// steht unter dem Namen und im Teilen-Titel, gehört nicht zu schema.org
+export const subline = "Rise Against the Machine";
